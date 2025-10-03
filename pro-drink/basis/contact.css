@@ -1,0 +1,133 @@
+/* Contact Page Specific Styles */
+
+body.contact-page {
+    background: #e8f5e9;
+    background: url(img/home.bg.jpg);
+}
+
+header {
+    background: #43a047;
+    color: #fff;
+    padding: 2rem 0;
+    border-bottom: 2px solid #388e3c;
+}
+
+.contact-nav {
+    background: #fff3e0;
+    padding: 0.5rem 0;
+    box-shadow: 0 2px 8px #eee;
+    text-align: center;
+    position: relative;
+}
+.cart-counter {
+    position: absolute;
+    right: 2rem;
+    top: 0.7rem;
+    background: #ff9800;
+    color: white;
+    border-radius: 20px;
+    padding: 0.3rem 1rem;
+    font-weight: bold;
+}
+.nav-link {
+    margin: 0 1.5rem;
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+}
+.nav-link:hover {
+    color: #1b5e20;
+    text-decoration: underline;
+}
+
+.contact-main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1rem;
+    text-align: center;
+}
+.contact-address-box {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #b2dfdb;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+.contact-email {
+    color: #ff9800;
+    text-decoration: underline;
+}
+.contact-map-container {
+    max-width: 400px;
+    margin: 0 auto 2rem auto;
+}
+.contact-map {
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #eee;
+}
+.contact-form {
+    max-width: 400px;
+    margin: 2rem auto;
+    text-align: left;
+}
+.contact-input, .contact-textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #388e3c;
+    border-radius: 4px;
+    background: #fff;
+    margin-bottom: 1rem;
+    font-family: inherit;
+}
+.contact-submit {
+    background: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.contact-submit:hover {
+    background: #1b5e20;
+}
+.contact-footer {
+    background: #ff9800;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+.view-cart-btn {
+    display: block;
+    margin: 0.5rem auto 0.5rem auto;
+    background: #43a047;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 0.3rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.view-cart-btn:hover {
+    background: #1b5e20;
+}
+.logo-moon {
+    position: absolute;
+    top: 18px;
+    left: 30px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #fffde7 url('img/ng logo.jpg') center/cover no-repeat;
+    box-shadow: -10px 0 0 0 #ff9800;
+    z-index: 10;
+    border: 4px solid #43a047;
+    /* Moon crescent effect */
+    box-shadow: -18px 0 0 0 #fff3e0, -10px 0 0 0 #ff9800;
+}
